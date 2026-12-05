@@ -26,7 +26,7 @@ Portfolio & writeups: **[soyjoel.com](https://soyjoel.com/)**
 | Project | What it is |
 |---|---|
 | **[Closeout](https://github.com/Ghxstsec/Closeout-Architecture)** | SaaS for pentest firms — manages post-report remediation: client portal for fix tracking, scoped automated retests, and remediation attestations |
-| **[CVE-2025-8110](https://github.com/Ghxstsec/metasploit-framework)** | Metasploit Active Contributor |
+| **[Multiple Metasploit Merges](https://github.com/Ghxstsec/metasploit-framework)** | Metasploit Active Contributor |
 | **[CVE-2026-39987](https://github.com/Ghxstsec/CVE-2026-39987)** | Marimo pre-auth RCE through unauthenticated terminal WebSocket |
 | **[PHP2SHELL-POC](https://github.com/Ghxstsec/PHP2SHELL-POC)** | PHP `session.upload_progress` RCE PoC |
 | **[ADEnumToolkit](https://github.com/Ghxstsec/ADEnumToolkit)** | AD enumeration / initial-recon CLI (NetExec, Impacket, bloodyAD) with LinPEAS-style report |
