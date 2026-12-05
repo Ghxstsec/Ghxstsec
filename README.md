@@ -26,11 +26,12 @@ Portfolio & writeups: **[soyjoel.com](https://soyjoel.com/)**
 | Project | What it is |
 |---|---|
 | **[Closeout](https://github.com/Ghxstsec/Closeout-Architecture)** | SaaS for pentest firms — manages post-report remediation: client portal for fix tracking, scoped automated retests, and remediation attestations |
-| **[CVE-2025-8110](https://github.com/Ghxstsec/CVE-2025-8110)** · [Metasploit PR #22115](https://github.com/rapid7/metasploit-framework/pull/22115) | Gogs authenticated RCE via symlink bypass — PoC + module submitted upstream |
+| **[CVE-2025-8110](https://github.com/Ghxstsec/metasploit-framework)** | Metasploit Active Contributor |
 | **[CVE-2026-39987](https://github.com/Ghxstsec/CVE-2026-39987)** | Marimo pre-auth RCE through unauthenticated terminal WebSocket |
 | **[PHP2SHELL-POC](https://github.com/Ghxstsec/PHP2SHELL-POC)** | PHP `session.upload_progress` RCE PoC |
 | **[ADEnumToolkit](https://github.com/Ghxstsec/ADEnumToolkit)** | AD enumeration / initial-recon CLI (NetExec, Impacket, bloodyAD) with LinPEAS-style report |
 | **[Subwordlist](https://github.com/Ghxstsec/Subwordlist)** | Target-tailored subdomain wordlist generator for authorized recon |
+| **[SHX](https://github.com/Ghxstsec/shx)** | Shell handler exchange. Shell handler made for the agentic era. |
 
 ---
 
@@ -42,7 +43,7 @@ Portfolio & writeups: **[soyjoel.com](https://soyjoel.com/)**
 | **eCPPT** – Certified Professional Penetration Tester | INE | January 2026 |
 | **CRTSv2** – Certified Red Team Specialist | CyberWarfare Labs | March 2026 |
 | **eJPT** – Junior Penetration Tester | INE | December 2025 |
-| Google Cybersecurity Professional Certificate | Coursera | July 2024 |
+| **Google Cybersecurity Professional Certificate** | Coursera | July 2024 |
 
 **In progress:** CRTP – Certified Red Team Professional (Altered Security)
 
